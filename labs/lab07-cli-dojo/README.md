@@ -1,5 +1,5 @@
 # Lab 7 — CLI dojo
-Pair: Alone - Barat Alimkhan · Started: 16:52 · Finished: 18:03
+Pair: Alone - Barat Alimkhan · Started: 04:47 PM · Finished: 06:34
 
 | # | Challenge | Command | Time |
 |---|-----------|---------|------|

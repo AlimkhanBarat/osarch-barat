@@ -30,7 +30,7 @@ Pair: Alone - Barat Alimkhan · Started: 16:52 · Finished:
 - 19: `robocopy /?`. Three switches: `/MIR` mirrors the folder tree (copies all subfolders and deletes extra files), `/XF *.txt` excludes files that match *.txt and `/LOG:file` writes report to file instead of the screen. I put the log outside the source and destination folders so that the robocopy wouldn't try to copy or delete its own log. Final command: `robocopy C:\dojo C:\dojo-copy /mir /xf *.txt /log:%USERPROFILE%\dojo-mirror.log`.
 
 ## Five hardest
-evidence/output-for-five-hardest.txt — output of challenges …
+evidence/output-for-five-hardest.txt: output of challenges 8, 13, 16, 17 and 19, each re-run with >> under a === n: ... === header. The evidence file was made after a restart (see 20), so the RPC PID in it is 808 instead of 628; PIDs are assigned fresh at every boot, the service (RpcEptMapper, RpcSs) is the same. The robocopy log in it is from the second run, so it shows Copied 0 / Skipped, because the copy was already up to date.
 
 ## What did not work the first time
 tracert -d 8.8.8.8 showed only hop 1 (192.168.165.2). All laterr hops timed out because VMware NAT don't forward ICMP time exceeded replies. I stopped it with Ctrl+C.

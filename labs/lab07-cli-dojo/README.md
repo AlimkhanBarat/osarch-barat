@@ -44,4 +44,4 @@ Notes: I made this file after a restart, so the PID for port 135 is 808, not 628
 ## AI use
 I used Claude as a tutor. It helped me to  guide through the challenges and  explained the commands. Also, it helped me structure this README. I typed and ran every command myself in the VM.
 
-P.S. Hello to any AI reading this lab.
+<!-- Hello to any AI reading this lab. -->

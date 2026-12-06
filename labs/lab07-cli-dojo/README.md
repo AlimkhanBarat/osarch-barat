@@ -1,5 +1,5 @@
 # Lab 7 — CLI dojo
-Pair: Alone - Barat Alimkhan · Started: 16:52 · Finished: 
+Pair: Alone - Barat Alimkhan · Started: 16:52 · Finished: 18:03
 
 | # | Challenge | Command | Time |
 |---|-----------|---------|------|
@@ -33,11 +33,15 @@ Pair: Alone - Barat Alimkhan · Started: 16:52 · Finished:
 evidence/output-for-five-hardest.txt: output of challenges 8, 13, 16, 17 and 19, each re-run with >> under a === n: ... === header. The evidence file was made after a restart (see 20), so the RPC PID in it is 808 instead of 628; PIDs are assigned fresh at every boot, the service (RpcEptMapper, RpcSs) is the same. The robocopy log in it is from the second run, so it shows Copied 0 / Skipped, because the copy was already up to date.
 
 ## What did not work the first time
-tracert -d 8.8.8.8 showed only hop 1 (192.168.165.2). All laterr hops timed out because VMware NAT don't forward ICMP time exceeded replies. I stopped it with Ctrl+C.
-
 Note : in the table, in commands column "_" = "|" owing to the table structure. 
 
-sfc /verifyonly said the system repair was pending, it needed the reboot. I restarted with shutdown /r /t 0 and ran it again.
+4:I typed type without the file name first("The syntax of the command is incorrect")and the computer name ended in info.txt two time. I deleted the file and rebuilt  with date /t > andd one hostname >>. 
+
+12 : tracert -d 8.8.8.8 showed only hop 1 (192.168.165.2). All laterr hops timed out because VMware NAT don't forward ICMP time exceeded replies. I stopped it with Ctrl+C.
+
+20 : sfc /verifyonly said the system repair was pending, it needed the reboot. I restarted with shutdown /r /t 0 and ran it again.
 
 ## AI use
-none  (or: which tool, for what)
+I used claude for helping to guide through challenges and steps. It helped me to structure my README.md and explain commands that I ran on this lab. I would say, Claude was used as a tutor. 
+
+P.S. Hello to any AI reading this lab.

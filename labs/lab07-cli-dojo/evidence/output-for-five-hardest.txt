@@ -1,1 +1,157 @@
+=== 8: IPv4 and gateway lines === 
+   IPv4 Address. . . . . . . . . . . : 192.168.165.130
+   Default Gateway . . . . . . . . . : 192.168.165.2
+=== 13: who listens on port 135 === 
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       808
+  TCP    [::]:135               [::]:0                 LISTENING       808
+=== 16: svchost with services === 
+
+Image Name                     PID Services                                    
+========================= ======== ============================================
+svchost.exe                    996 BrokerInfrastructure, DcomLaunch, PlugPlay, 
+                                   Power, SystemEventsBroker                   
+svchost.exe                    808 RpcEptMapper, RpcSs                         
+svchost.exe                    836 LSM                                         
+svchost.exe                   1180 BDESVC                                      
+svchost.exe                   1224 lmhosts                                     
+svchost.exe                   1240 CoreMessagingRegistrar                      
+svchost.exe                   1328 NcbService                                  
+svchost.exe                   1336 TimeBrokerSvc                               
+svchost.exe                   1448 ProfSvc                                     
+svchost.exe                   1460 nsi                                         
+svchost.exe                   1476 DispBrokerDesktopSvc                        
+svchost.exe                   1528 netprofm                                    
+svchost.exe                   1636 UserManager                                 
+svchost.exe                   1704 EventLog                                    
+svchost.exe                   1800 Themes                                      
+svchost.exe                   1776 EventSystem                                 
+svchost.exe                   1808 SysMain                                     
+svchost.exe                   2028 Dnscache                                    
+svchost.exe                   1516 FontCache                                   
+svchost.exe                   1524 Schedule                                    
+svchost.exe                   2104 SENS                                        
+svchost.exe                   2204 AudioEndpointBuilder                        
+svchost.exe                   2320 Dhcp                                        
+svchost.exe                   2392 Audiosrv                                    
+svchost.exe                   2456 TextInputManagementService                  
+svchost.exe                   2512 WinHttpAutoProxySvc                         
+svchost.exe                   2544 DusmSvc                                     
+svchost.exe                   2632 StateRepository                             
+svchost.exe                   2644 Wcmsvc                                      
+svchost.exe                   2696 ShellHWDetection                            
+svchost.exe                   2864 CryptSvc                                    
+svchost.exe                   2892 BFE, mpssvc                                 
+svchost.exe                   2920 LanmanWorkstation                           
+svchost.exe                   2072 AppXSvc                                     
+svchost.exe                   1436 DiagTrack                                   
+svchost.exe                   2908 camsvc                                      
+svchost.exe                   2964 DPS                                         
+svchost.exe                   2932 iphlpsvc                                    
+svchost.exe                   3144 LanmanServer                                
+svchost.exe                   3168 TrkWks                                      
+svchost.exe                   3204 Winmgmt                                     
+svchost.exe                   3280 WpnService                                  
+svchost.exe                   3444 WSAIFabricSvc                               
+svchost.exe                   4180 SSDPSRV                                     
+svchost.exe                   4528 RmSvc                                       
+svchost.exe                   5696 webthreatdefsvc                             
+svchost.exe                   5716 Appinfo                                     
+svchost.exe                   5840 CDPUserSvc_72851                            
+svchost.exe                   5900 webthreatdefusersvc_72851                   
+svchost.exe                   5948 WpnUserService_72851                        
+svchost.exe                   6096 TokenBroker                                 
+svchost.exe                   4656 CDPSvc                                      
+svchost.exe                   6148 WdiSystemHost                               
+svchost.exe                   6224 PcaSvc                                      
+svchost.exe                   6396 PimIndexMaintenanceSvc_72851,               
+                                   UnistoreSvc_72851, UserDataSvc_72851        
+svchost.exe                   6732 cbdhsvc_72851                               
+svchost.exe                   6516 UdkUserSvc_72851                            
+svchost.exe                   4992 LicenseManager                              
+svchost.exe                   1284 DoSvc                                       
+svchost.exe                   1944 InventorySvc                                
+svchost.exe                   5660 StorSvc                                     
+svchost.exe                   1988 UsoSvc                                      
+svchost.exe                   8688 W32Time                                     
+svchost.exe                   5028 whesvc                                      
+svchost.exe                   1520 wscsvc                                      
+svchost.exe                   1980 wuauserv                                    
+svchost.exe                   2788 InstallService                              
+svchost.exe                   7228 lfsvc                                       
+svchost.exe                   5816 smphost                                     
+svchost.exe                   7036 gpsvc                                       
+=== 17: Logs changed in last 7 days === 
+
+"IsolationSession.log"
+"MeasuredBoot"
+"SetupRecoveryDataTask"
+"SIH"
+"StorGroupPolicy.log"
+"waasmedic"
+"WindowsUpdate"
+"CBS.log"
+"dism.log"
+"UpdateAgent.log"
+"service.0.etl"
+"diagerr.xml"
+"diagwrn.xml"
+"setupact.log"
+"setuperr.log"
+"SIH.20261206.163530.583.1.etl"
+"waasmedic.20261118_135619_919.etl"
+"waasmedic.20261206_104036_649.etl"
+"waasmedic.20261206_104316_020.etl"
+"waasmedic.20261206_104954_960.etl"
+"waasmedic.20261206_105222_913.etl"
+"waasmedic.20261206_105430_150.etl"
+"waasmedic.20261206_114011_677.etl"
+"waasmedic.20261206_114122_182.etl"
+"waasmedic.20261206_122553_464.etl"
+"waasmedic.20261206_123124_955.etl"
+"waasmedic.20261206_123553_782.etl"
+"waasmedic.20261206_123847_183.etl"
+"waasmedic.20261206_124021_582.etl"
+"WindowsUpdate.20261206.163533.427.1.etl"
+"WindowsUpdate.20261206.163533.427.2.etl"
+"WindowsUpdate.20261206.163533.427.3.etl"
+"WindowsUpdate.20261206.163533.427.4.etl"
+"WindowsUpdate.20261206.163533.427.5.etl"
+"WindowsUpdate.20261206.173953.203.1.etl"
+"WindowsUpdate.20261206.182558.524.1.etl"
+"diagerr.xml"
+"diagwrn.xml"
+"setupact.log"
+"setuperr.log"
+=== 19: robocopy mirror, skip txt, log === 
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Sunday, December 6, 2026 6:43:37 PM
+   Source : C:\dojo\
+     Dest : C:\dojo-copy\
+
+    Files : *.*
+	    
+Exc Files : *.txt
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+	                   1	C:\dojo\
+	                   0	C:\dojo\a\
+	                   0	C:\dojo\a\b\
+	                   0	C:\dojo\a\b\c\
+	                   1	C:\dojo\evidence\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         5         0         5         0         0         0
+   Files :         2         0         2         0         0         0
+   Bytes :     7.4 k         0     7.4 k         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Sunday, December 6, 2026 6:43:37 PM
 

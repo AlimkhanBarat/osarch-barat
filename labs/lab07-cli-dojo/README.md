@@ -9,13 +9,13 @@ Pair: <your name> + <partner> · Started: 16:52 · Finished: 18:05
 | 4 | Add the computer name to the end of that file, then print the file. | hostname >> C:\dojo\info.txt | 05:04 PM |
 | 5 | Print your home folder and computer name from environment variables. | %USERPROFILE%, then %COMPUTERNAME% | 05:09 PM |
 | 6 | List every .exe in C:\Windows\System32 whose name starts with “net”. | dir C:\Windows\System32\net*.exe | 05:11 PM |
-| 7 | Count the .dll files in System32 — one number on the screen. | dir /b C:\Windows\System32\*.dll | find /c /v "" | 05:18 PM 
-| 8 | Show only your IPv4 address and default gateway lines. | ipconfig | findstr "IPv4 Gateway 192.168" | 05:22 PM |
+| 7 | Count the .dll files in System32 — one number on the screen. | dir /b C:\Windows\System32\*.dll _ find /c /v "" | 05:18 PM 
+| 8 | Show only your IPv4 address and default gateway lines. | ipconfig _ findstr "IPv4 Gateway 192.168" | 05:22 PM |
 | 9 | Show the MAC address of your network adapter. | getmac | 05:24 PM |
 | 10 | Ping your default gateway exactly two times. | ping -n 2 192.168.165.2 | 05:27 PM |
 | 11 | Find the IP address of ubuntu.com and which DNS server answered. | nslookup ubuntu.com | 05:29 PM |
 | 12 | Show the route to 8.8.8.8 without name lookups. | tracert -d 8.8.8.8 | 05:35 PM |
-| 13 | Show which PID is listening on port 135. | netstat -ano | findstr :135 | 05:41 PM |
+| 13 | Show which PID is listening on port 135. | netstat -ano _ findstr :135 | 05:41 PM |
 | 14 | Turn that PID into a program name — one command. | tasklist /fi "PID eq 628" | 05:43 PM |
 | 15 | Start Notepad, then end it from the command line. | taskkill /im notepad.exe | 05:45 PM |
 | 16 | List every svchost.exe with the services running inside it. | tasklist /svc /fi "imagename eq svchost.exe" | 05:49 PM |

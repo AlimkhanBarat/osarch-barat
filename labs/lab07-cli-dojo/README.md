@@ -20,10 +20,10 @@ Pair: <your name> + <partner> · Started: 16:52 · Finished: 18:05
 | 15 | Start Notepad, then end it from the command line. | taskkill /im notepad.exe | 05:45 PM |
 | 16 | List every svchost.exe with the services running inside it. | tasklist /svc /fi "imagename eq svchost.exe" | 05:49 PM |
 | 17 | List the files in C:\Windows\Logs (and below) changed in the last 7 days. | forfiles /p C:\Windows\Logs /s /d +11/29/2026 | 05:59 PM |
-| 18 | 	Show when this machine last booted — one line only. (Administrator) | systeminfo | findstr /c:"System Boot Time" | 06:04 PM |
+| 18 | 	Show when this machine last booted — one line only. (Administrator) | systeminfo _ findstr /c:"System Boot Time" | 06:04 PM |
 | 19 | Mirror C:\dojo to C:\dojo-copy, skip *.txt files, and write a log file. | type %USERPROFILE%\dojo-mirror.log | 06:13 PM |
 | 20 | Check the protected system files without repairing them, and write what the result means. (Administrator) | sfc /verifyonly | 06:34 PM |
-
+Note : here, in commands column "_" = "|" owing to the table structure. 
 
 ## Read the help
 - 17: `forfiles /?`. The switch that selects by date is `/D`. With a date and `+` (`/D +11/29/2026`) it selects files modified on or after that date, that gives the last 7 days. `/D -7` looks right but selects files modified 7 or more days ago (older files). I also used `/P` for the folder (C:\Windows\Logs) and `/S` for subfolders. Final command: `forfiles /p C:\Windows\Logs /s /d +11/29/2026`.

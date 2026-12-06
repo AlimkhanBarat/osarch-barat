@@ -6,7 +6,7 @@ Pair: <your name> + <partner> · Started: 16:52 · Finished: 18:05
 | 1 | Print the current folder | cd | 04:47 PM |
 | 2 | Create C:\dojo\a\b\c with one command. | mkdir C:\dojo\a\b\c | 04:58 PM |
 | 3 | Write today’s date into C:\dojo\info.txt. | date /t > C:\dojo\info.txt | 05:00 PM |
-| 4 | Add the computer name to the end of that file, then print the file. | hostname >> C:\dojo\info.txt | time /t |
+| 4 | Add the computer name to the end of that file, then print the file. | hostname >> C:\dojo\info.txt | 05:04 PM |
 | 5 | Print your home folder and computer name from environment variables. | %USERPROFILE%, then %COMPUTERNAME% | 05:09 PM |
 | 6 | List every .exe in C:\Windows\System32 whose name starts with “net”. | dir C:\Windows\System32\net*.exe | 05:11 PM |
 | 7 | Count the .dll files in System32 — one number on the screen. | dir /b C:\Windows\System32\*.dll | find /c /v "" | 05:18 PM 

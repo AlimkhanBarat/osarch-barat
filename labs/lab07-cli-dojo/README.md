@@ -32,7 +32,7 @@ Pair: Alone, Barat Alimkhan · Started: 16:47 · Finished: 18:34
 - 19: `robocopy /?`. Three switches: `/MIR` mirrors the folder tree (copies all subfolders and deletes extra files), `/XF *.txt` excludes files that match *.txt, and `/LOG:file` writes the report to a file instead of the screen. I put the log outside the source and destination folders so that robocopy would not try to copy or delete its own log.
 
 ## Five hardest
-evidence/output-for-five-hardest.txt: output of challenges 8, 13, 16, 17 and 19, each with a header.
+[evidence/output-for-five-hardest.txt](evidence/output-for-five-hardest.txt): output of challenges 8, 13, 16, 17 and 19, each with a header.
 Notes: I made this file after a restart, so the PID for port 135 is 808, not 628 (PIDs change at every boot). Robocopy shows "Copied 0" because the copy already existed.
 
 ## What did not work the first time

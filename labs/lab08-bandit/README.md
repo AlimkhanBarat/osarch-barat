@@ -7,7 +7,7 @@ Environment: Ubuntu 26.04 VM in VMware Workstation, reached over SSH from Window
 
 | Level | Command | Reasoning |
 |---|---|---|
-| 0 → 1 | `ls -la`, then `cat readme` | The level goal says the password is in a file called `readme` in the home folder, and `ls -la` showed that file there, so `cat` prints its contents. |
+| 0 → 1 | `ls -la`, then `cat readme` | The level goal says the password is in file called `readme` in home folder, and `ls -la` showed that file there, so `cat` prints its contents. |
 | 1 → 2 | `cat ./-` | The goal says the password is in a file named `-`, but `cat -` reads standard input instead of a file, so I used the path `./-` to make `-` a file name. |
 | 2 → 3 | `cat ./"--spaces in this filename--"` | The file name contains spaces and starts with `--`, so I quoted it to keep it as one argument and added `./` so `cat` does not read it as an option. |
 | 3 → 4 | `cd inhere`, `ls -la`, `cat ./...Hiding-From-You` | The goal says the file is hidden in `inhere`, and plain `ls` showed nothing, so I used `ls -la` to list files whose names start with a dot and printed the one I found. |
@@ -38,7 +38,7 @@ Every refusal goes to standard error (`>&2`) with a non-zero exit code, because 
 
 ## What did not work the first time
 
-After finding the bandit3 password, I typed `ssh bandit3@bandit.labs.overthewire.org -p 2220` while I was still logged in as bandit2. The server answered "Connecting from/to localhost is blocked" and "Could not create directory '/home/bandit2/.ssh' (Permission denied)". The error taught me to check the prompt before connecting: I was already on the Bandit server, so I first had to `exit` back to `barat@localhost` and connect from my own VM.
+After finding bandit3 password, I typd `ssh bandit3@bandit.labs.overthewire.org -p 2220` while I was stilll logged in as bandit2. The server answered "Connecting from/to localhost is blocked" and "Could not create directory '/home/bandit2/.ssh' (Permission denied)". That error taught me to check prompt before connecting: I was already on the Bandit server, so I first had to `exit` back to `barat@localhost` and connect from my own VM.
 
 ## Evidence
 - `evidence/script-run-level-5.txt`: the script connecting as bandit5, with `whoami` printing `bandit5`

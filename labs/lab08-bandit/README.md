@@ -41,6 +41,6 @@ Every refusal goes to standard error (`>&2`) with a non-zero exit code, because 
 After finding bandit3 password, I typd `ssh bandit3@bandit.labs.overthewire.org -p 2220` while I was stilll logged in as bandit2. The server answered "Connecting from/to localhost is blocked" and "Could not create directory '/home/bandit2/.ssh' (Permission denied)". That error taught me to check prompt before connecting: I was already on the Bandit server, so I first had to `exit` back to `barat@localhost` and connect from my own VM.
 
 ## Evidence
-- `evidence/script-run-level-5.txt`: the script connecting as bandit5, with `whoami` printing `bandit5`
-- `evidence/script-run-no-argument.txt`: the refusal and its exit code (1)
-- `evidence/shellcheck-clean.txt`: ShellCheck with no findings (exit code 0)
+- [evidence/script-run-level-5.txt](evidence/script-run-level-5.txt): the script connecting as bandit5, with `whoami` printing `bandit5`
+- [evidence/script-run-no-argument.txt](evidence/script-run-no-argument.txt): the refusal and its exit code (1)
+- [evidence/shellcheck-clean.txt](evidence/shellcheck-clean.txt): ShellCheck with no findings (exit code 0)

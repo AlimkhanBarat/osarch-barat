@@ -1,6 +1,6 @@
 # Ticket 3: The intern cannot see the shared folder
 
-Pair: Barat Alimkhan (Ubuntu VM) and [PARTNER NAME] (Windows VM).
+Pair: Barat Alimkhan (Ubuntu VM) and Marlenkyzy Amina (Windows VM).
 Environment: VMware Workstation Pro, both guests on the VMware NAT network. The other pair ran the fault scripts on both VMs on 18 December 2026.
 
 ## 1. What was asked

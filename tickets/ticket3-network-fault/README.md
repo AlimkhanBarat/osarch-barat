@@ -35,7 +35,7 @@ I checked from the bottom layer up: the adapter was up (row 1), the address and 
 - **Fix:** I backed up the broken file (row 12) and removed the block with `nano` (row 13). /etc/hosts is itself the stored configuration, so here the fix that proves the cause and the permanent fix are the same edit. Names resolved and pings worked again (rows 14-16). A search of `/etc` found nothing else that would add the entries back (row 17).
 - **After-reboot check:** after `sudo reboot`, uptime showed 1 minute, /etc/hosts had no false entries, and the gateway, 8.8.8.8, google.com and github.com all worked (row 18).
 
-### Windows, [PARTNER NAME]
+### Windows, Marlenkyzy Amina
 
 Transcript: [transcript-windows.md](transcript-windows.md)
 
